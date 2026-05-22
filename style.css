@@ -1,24 +1,155 @@
+/* ===========================
+   RESET & BASE
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #1a0f0f;
+    color: #f2e8d5;
+}
+
+/* ===========================
+   CONTENEUR CENTRÉ
+=========================== */
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* ===========================
+   HEADER
+=========================== */
 .header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 24px 40px;
 }
 
-.menu{
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #f2e8d5;
+}
+
+/* ===========================
+   MENU DE NAVIGATION
+=========================== */
+.menu {
     display: flex;
-    justify-content: space-between;
-    gap: 32px;
-
+    gap: 36px;
 }
 
-.container{
-    width:60%;
-    margin: 0 auto;
-
+.menu a {
+    text-decoration: none;
+    color: #f2e8d5;
+    font-size: 15px;
+    font-weight: 300;
+    letter-spacing: 0.5px;
 }
 
-.full_width{
+.menu a:hover {
+    opacity: 0.6;
+}
+
+/* ===========================
+   BOUTON CONTACT
+=========================== */
+.btn-contact {
+    text-decoration: none;
+    color: #1a0f0f;
+    background-color: #f2e8d5;
+    font-size: 14px;
+    font-weight: 400;
+    padding: 10px 20px;
+    border-radius: 999px;
+    transition: opacity 0.2s;
+}
+
+.btn-contact:hover {
+    opacity: 0.85;
+}
+
+/* ===========================
+   SECTION HERO
+=========================== */
+.hero {
+    margin-top: 16px;
+    margin-bottom: 0;
+}
+
+.hero-img-wrapper {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.hero-img-wrapper img {
     width: 100%;
+    height: 600px;
     object-fit: cover;
+    display: block;
+}
 
+.hero-text {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+}
+
+.hero-tagline {
+    font-family: 'Playfair Display', serif;
+    font-size: 80px;
+    font-weight: 700;
+    color: #f2e8d5;
+    line-height: 1.05;
+}
+
+.hero-sub {
+    margin-top: 12px;
+    font-size: 15px;
+    font-weight: 300;
+    color: #f2e8d5;
+    letter-spacing: 0.5px;
+}
+
+/* ===========================
+   INTRO TEXT
+=========================== */
+.intro {
+    padding: 48px 0;
+    border-top: 1px solid rgba(242, 232, 213, 0.2);
+    margin-top: 40px;
+}
+
+.intro p {
+    font-size: 16px;
+    line-height: 1.8;
+    font-weight: 300;
+    color: rgba(242, 232, 213, 0.75);
+    max-width: 600px;
+}
+
+/* ===========================
+   GALERIE
+=========================== */
+.gallery {
+    width: 80%;
+    margin: 0 auto 64px auto;
+    display: flex;
+    gap: 16px;
+}
+
+.gallery img {
+    width: 50%;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
 }
